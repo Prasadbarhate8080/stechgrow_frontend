@@ -1,0 +1,60 @@
+.business-health-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 2px 2px 12px rgba(0,0,0,0.1);
+  background-color: #fafafa;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.status-button,
+.advisory-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.status-button {
+  background-color: #007bff;
+  color: white;
+}
+
+.advisory-button {
+  background-color: #28a745;
+  color: white;
+}
+
+.status-button:hover {
+  background-color: #0056b3;
+}
+
+.advisory-button:hover {
+  background-color: #1e7e34;
+}
+
+.status-panel, .advisory-panel {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.status-panel h3, .advisory-panel h3 {
+  color: #333;
+}
+
+.status-panel ul, .advisory-panel ul {
+  margin-left: 20px;
+  list-style-type: disc;
+}

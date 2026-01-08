@@ -1,0 +1,195 @@
+/* Reset and font */
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* Full page gradient background with centered card */
+.auth-container {
+  height: 100vh;
+  background: darkgrey; /* professional dashboard background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card container */
+.auth-card {
+  background: #ffffff;
+  width: 380px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Headings */
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.auth-card p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+/* Input groups */
+.input-group {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 13px;
+  color: #444;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.input-group input:focus {
+  border-color: #667eea;
+}
+
+
+/* Switch between login/signup */
+.switch-text {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.switch-text span {
+  color: #667eea;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Business setup question */
+.question {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+/* Option cards */
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.option-card {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.option-card:hover {
+  border-color: #667eea;
+}
+
+.option-card.selected {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+/* Dropdown select */
+.dropdown {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  transition: border 0.2s ease;
+}
+
+.dropdown:focus {
+  border-color: #667eea;
+}
+
+.kpi-card {
+  background: #f5f5f5;
+  border-radius: 12px;
+  padding: 12px 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.kpi-card h4 {
+  margin: 0 0 5px 0;
+  font-size: 14px;
+  color: #333;
+}
+.kpi-card p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111;
+}
+
+
+.chart-select {
+  width: 220px;   /* compact dropdown */
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.success-msg {
+  color: #0f7b0f;
+  background: #e8f7e8;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.error-msg {
+  color: #b00020;
+  background: #fdeaea;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.auth-btn {
+  padding: 6px 6px;      /* text ke hisab se compact padding */
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #667eea;
+  color: white;
+  width: auto;            /* width text ke hisab se */
+  transition: background 0.3s;
+}
+
+.auth-btn:hover {
+  background-color: #5563c1;
+}
+
+
