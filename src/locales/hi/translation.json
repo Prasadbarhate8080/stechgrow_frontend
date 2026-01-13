@@ -1,0 +1,17 @@
+{
+  "businessSetup": "व्यवसाय सेटअप",
+  "businessName": "व्यवसाय का नाम",
+  "enterBusinessName": "व्यवसाय का नाम दर्ज करें",
+  "businessCategory": "व्यवसाय श्रेणी",
+  "selectCategory": "श्रेणी चुनें",
+  "chooseLanguage": "भाषा चुनें",
+  "next": "आगे बढ़ें",
+  "fillAllFields": "कृपया सभी फ़ील्ड भरें",
+
+  "uploadTitle": "व्यवसाय डेटा अपलोड करें",
+  "uploadSubtitle": "CSV फ़ाइल चुनें, डेटा देखें और चार्ट चुनें",
+  "csvSuccess": "CSV सफलतापूर्वक अपलोड हुआ",
+  "csvError": "CSV फ़ाइल अमान्य है",
+  "selectChart": "चार्ट चुनें",
+  "analyzeData": "डेटा विश्लेषण करें"
+}

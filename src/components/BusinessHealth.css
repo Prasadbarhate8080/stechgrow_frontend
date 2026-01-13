@@ -1,60 +1,92 @@
+/* ===============================
+   Business Health Page Background
+================================ */
+body {
+  background-color: #125482;
+}
+
+/* ===============================
+   Main Container
+================================ */
 .business-health-container {
   max-width: 800px;
-  margin: 20px auto;
-  padding: 20px;
-  font-family: Arial, sans-serif;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  box-shadow: 2px 2px 12px rgba(0,0,0,0.1);
-  background-color: #fafafa;
+  margin: 40px auto;
+  padding: 25px;
+  font-family: "Inter", "Poppins", Arial, sans-serif;
+  border-radius: 14px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+  background-color: #ffffff; /* card white rahega */
 }
 
+/* ===============================
+   Button Group
+================================ */
 .button-group {
   display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
+  gap: 14px;
+  margin-bottom: 25px;
 }
 
+/* ===============================
+   Buttons
+================================ */
 .status-button,
 .advisory-button {
-  padding: 10px 20px;
-  font-size: 16px;
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 500;
   border: none;
-  border-radius: 5px;
+  border-radius: 10px;
   cursor: pointer;
+  transition: all 0.25s ease;
 }
 
+/* Status Button */
 .status-button {
-  background-color: #007bff;
-  color: white;
-}
-
-.advisory-button {
-  background-color: #28a745;
-  color: white;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #ffffff;
 }
 
 .status-button:hover {
-  background-color: #0056b3;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(37,99,235,0.4);
+}
+
+/* Advisory Button */
+.advisory-button {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #ffffff;
 }
 
 .advisory-button:hover {
-  background-color: #1e7e34;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(22,163,74,0.4);
 }
 
-.status-panel, .advisory-panel {
+/* ===============================
+   Panels
+================================ */
+.status-panel,
+.advisory-panel {
   margin-top: 20px;
-  padding: 15px;
-  background-color: #ffffff;
-  border: 1px solid #ddd;
-  border-radius: 10px;
+  padding: 18px 20px;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  border-left: 5px solid #125482;
 }
 
-.status-panel h3, .advisory-panel h3 {
-  color: #333;
+/* Panel Headings */
+.status-panel h3,
+.advisory-panel h3 {
+  color: #111827;
+  margin-bottom: 10px;
+  font-size: 16px;
 }
 
-.status-panel ul, .advisory-panel ul {
+/* Lists */
+.status-panel ul,
+.advisory-panel ul {
   margin-left: 20px;
   list-style-type: disc;
+  color: #374151;
 }

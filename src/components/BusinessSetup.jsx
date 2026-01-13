@@ -1,21 +1,30 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import "./Auth.css";
 
 function BusinessSetup() {
+  const { t, i18n } = useTranslation();
+  const navigate = useNavigate();
+
   const [businessName, setBusinessName] = useState("");
   const [businessCategory, setBusinessCategory] = useState("");
-  const [language, setLanguage] = useState("English");
+  const [language, setLanguage] = useState(
+    localStorage.getItem("appLanguage") || "en"
+  );
 
-  const navigate = useNavigate();
+  const handleLanguageChange = (lang) => {
+    setLanguage(lang);
+    i18n.changeLanguage(lang);               // 🔥 MAIN LOGIC
+    localStorage.setItem("appLanguage", lang);
+  };
 
   const handleNext = () => {
     if (!businessName || !businessCategory) {
-      alert("Please fill all fields");
+      alert(t("fillAllFields"));
       return;
     }
 
-    // Optional: store data for next steps
     localStorage.setItem(
       "businessSetup",
       JSON.stringify({
@@ -25,21 +34,20 @@ function BusinessSetup() {
       })
     );
 
-    // Navigate to DataUpload page
     navigate("/data-upload");
   };
 
   return (
     <div className="auth-container">
       <div className="auth-card">
-        <h2>Business Setup</h2>
+        <h2>{t("businessSetup")}</h2>
 
         {/* Business Name */}
         <div className="input-group">
-          <label>Business Name</label>
+          <label>{t("businessName")}</label>
           <input
             type="text"
-            placeholder="Enter your business name"
+            placeholder={t("enterBusinessName")}
             value={businessName}
             onChange={(e) => setBusinessName(e.target.value)}
           />
@@ -47,13 +55,13 @@ function BusinessSetup() {
 
         {/* Business Category */}
         <div className="input-group">
-          <label>Business Category</label>
+          <label>{t("businessCategory")}</label>
           <select
             className="dropdown"
             value={businessCategory}
             onChange={(e) => setBusinessCategory(e.target.value)}
           >
-            <option value="">Select Category</option>
+            <option value="">{t("selectCategory")}</option>
             <option>Manufacturing</option>
             <option>Retail / Trading</option>
             <option>IT and Software</option>
@@ -74,23 +82,22 @@ function BusinessSetup() {
 
         {/* Language Selection */}
         <div className="input-group">
-          <label>Choose Language</label>
+          <label>{t("chooseLanguage")}</label>
           <select
             className="dropdown"
             value={language}
-            onChange={(e) => setLanguage(e.target.value)}
+            onChange={(e) => handleLanguageChange(e.target.value)}
           >
-            <option>English</option>
-            <option>Hindi</option>
-            <option>Marathi</option>
-            <option>Telugu</option>
-            <option>Kannada</option>
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+            <option value="mr">मराठी</option>
+            <option value="te">తెలుగు</option>
+            <option value="kn">ಕನ್ನಡ</option>
           </select>
         </div>
 
-        {/* Next Button */}
         <button className="auth-btn" onClick={handleNext}>
-          Next
+          {t("next")}
         </button>
       </div>
     </div>

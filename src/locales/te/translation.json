@@ -1,0 +1,23 @@
+{
+  "businessSetup": "వ్యాపార సెటప్",
+  "businessName": "వ్యాపార పేరు",
+  "enterBusinessName": "వ్యాపార పేరును నమోదు చేయండి",
+  "businessCategory": "వ్యాపార వర్గం",
+  "selectCategory": "వర్గాన్ని ఎంచుకోండి",
+  "chooseLanguage": "భాషను ఎంచుకోండి",
+  "next": "తదుపరి",
+  "fillAllFields": "దయచేసి అన్ని వివరాలు పూరించండి",
+
+  "uploadTitle": "వ్యాపార డేటా అప్లోడ్ చేయండి",
+  "uploadSubtitle": "CSV ఫైల్ ఎంచుకుని, డేటాను చూడండి మరియు చార్ట్ ఎంచుకోండి",
+  "csvSuccess": "CSV విజయవంతంగా అప్లోడ్ అయ్యింది",
+  "csvError": "CSV ఫైల్ చెల్లదు",
+  "selectChart": "చార్ట్ ఎంచుకోండి",
+  "pieChart": "పై చార్ట్",
+  "barChart": "బార్ చార్ట్",
+  "columnChart": "కాలమ్ చార్ట్",
+  "lineChart": "లైన్ చార్ట్",
+  "analyzeData": "డేటాను విశ్లేషించండి",
+  "uploadCsv": "CSV ఫైల్ అప్లోడ్ చేయండి",
+  "csvPreview": "CSV ప్రివ్యూ (మొదటి 5 వరుసలు)"
+}

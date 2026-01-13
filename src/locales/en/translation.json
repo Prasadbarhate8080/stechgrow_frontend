@@ -1,0 +1,17 @@
+{
+  "businessSetup": "Business Setup",
+  "businessName": "Business Name",
+  "enterBusinessName": "Enter business name",
+  "businessCategory": "Business Category",
+  "selectCategory": "Select category",
+  "chooseLanguage": "Choose Language",
+  "next": "Next",
+  "fillAllFields": "Please fill all fields",
+
+  "uploadTitle": "Upload Business Data",
+  "uploadSubtitle": "Select CSV file, preview data & choose chart",
+  "csvSuccess": "CSV uploaded successfully",
+  "csvError": "CSV file is invalid",
+  "selectChart": "Select Chart",
+  "analyzeData": "Analyze Data"
+}

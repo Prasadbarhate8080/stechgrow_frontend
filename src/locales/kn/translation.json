@@ -1,0 +1,23 @@
+{
+  "businessSetup": "ವ್ಯವಹಾರ ಸೆಟಪ್",
+  "businessName": "ವ್ಯವಹಾರದ ಹೆಸರು",
+  "enterBusinessName": "ವ್ಯವಹಾರದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+  "businessCategory": "ವ್ಯವಹಾರದ ವರ್ಗ",
+  "selectCategory": "ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "chooseLanguage": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "next": "ಮುಂದೆ",
+  "fillAllFields": "ದಯವಿಟ್ಟು ಎಲ್ಲಾ ವಿವರಗಳನ್ನು ತುಂಬಿರಿ",
+
+  "uploadTitle": "ವ್ಯವಹಾರ ಡೇಟಾ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+  "uploadSubtitle": "CSV ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ, ಡೇಟಾವನ್ನು ನೋಡಿ ಮತ್ತು ಚಾರ್ಟ್ ಆಯ್ಕೆಮಾಡಿ",
+  "csvSuccess": "CSV ಯಶಸ್ವಿಯಾಗಿ ಅಪ್‌ಲೋಡ್ ಆಯಿತು",
+  "csvError": "CSV ಫೈಲ್ ಅಮಾನ್ಯವಾಗಿದೆ",
+  "selectChart": "ಚಾರ್ಟ್ ಆಯ್ಕೆಮಾಡಿ",
+  "pieChart": "ಪೈ ಚಾರ್ಟ್",
+  "barChart": "ಬಾರ್ ಚಾರ್ಟ್",
+  "columnChart": "ಕಾಲಮ್ ಚಾರ್ಟ್",
+  "lineChart": "ಲೈನ್ ಚಾರ್ಟ್",
+  "analyzeData": "ಡೇಟಾವನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+  "uploadCsv": "CSV ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+  "csvPreview": "CSV ಪೂರ್ವಾವಲೋಕನ (ಮೊದಲ 5 ಸಾಲುಗಳು)"
+}
