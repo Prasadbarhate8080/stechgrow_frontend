@@ -21,8 +21,8 @@ function App() {
         {/* Business Flow */}
         <Route path="/business-setup" element={<BusinessSetup />} />
         <Route path="/data-upload" element={<DataUpload />} />
-         <Route path="/analyze" element={<AnalyzeData />} />
-         <Route path="/business-health" element={<BusinessHealth />} />
+        <Route path="/analyze" element={<AnalyzeData />} />
+        <Route path="/business-health" element={<BusinessHealth />} />
         {/* Fallback */}
         <Route path="*" element={<Navigate to="/login" />} />
       </Routes>
